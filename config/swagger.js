@@ -11,6 +11,10 @@ const options = {
     },
     servers: [
       {
+        url: "https://muslima-node.onrender.com/api",
+        description: "Server",
+      },
+      {
         url: "http://localhost:5000/api",
         description: "Building Server",
       },
